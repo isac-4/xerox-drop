@@ -2,6 +2,7 @@
   "name": "xerox-drop",
   "version": "0.1.0",
   "description": "QR file drop for print shops: customers upload from their phone, the shop prints, files delete themselves.",
+  "license": "MIT",
   "scripts": {
     "start": "node server.js",
     "online": "node server.js --online",

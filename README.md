@@ -91,3 +91,7 @@ To show the timer instead, run `npm start -- --ttl=0.5` and don't press Print.
 | `--dry-run` | `DRY_RUN=1` | off | Simulate printing |
 
 Pass flags after `--` with npm, for example `npm run online -- --ttl=5`.
+
+## License
+
+MIT. See [LICENSE](LICENSE).

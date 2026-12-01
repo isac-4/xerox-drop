@@ -1,0 +1,14 @@
+{
+  "name": "xerox-drop",
+  "version": "0.1.0",
+  "description": "QR file drop for print shops: customers upload from their phone, the shop prints, files delete themselves.",
+  "scripts": {
+    "start": "node server.js",
+    "online": "node server.js --online",
+    "setup": "node scripts/setup.js",
+    "test-mode": "node server.js --dry-run --ttl=1"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
